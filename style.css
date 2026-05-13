@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #fff8e1, #ffe082);
+  color: #333;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.background-overlay {
+  background: url('images/goldbar.png') no-repeat center center;
+  background-size: cover;
+  position: fixed;
+  opacity: 0.05;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f57c00;
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+header .center h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 0;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+}
+
+#datetime {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+select {
+  padding: 6px 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+main {
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 100px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.icon {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  animation: fadeUp 1s ease;
+}
+
+.icon:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.icon img {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+.icon span {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.fade-in {
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

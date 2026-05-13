@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gold AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-overlay"></div>
+  <header>
+    <div class="left">
+      <select id="location-select">
+        <option value="Chennai">Chennai</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Kolkata">Kolkata</option>
+      </select>
+    </div>
+    <div class="center">
+      <h1>Gold AI</h1>
+    </div>
+    <div class="right" id="datetime"></div>
+  </header>
+
+  <main class="fade-in">
+    <div class="grid">
+      <div class="icon" onclick="navigateTo('rate')">
+        <img src="icons/rate.png" alt="Rate">
+        <span>7-Day Gold Rate</span>
+      </div>
+      <div class="icon" onclick="navigateTo('graph')">
+        <img src="icons/graph.png" alt="Graph">
+        <span>Gold Price Graph</span>
+      </div>
+      <div class="icon" onclick="navigateTo('predict')">
+        <img src="icons/predict.png" alt="Predict">
+        <span>Forecast & Advice</span>
+      </div>
+      <div class="icon" onclick="navigateTo('news')">
+        <img src="icons/news.png" alt="News">
+        <span>News & Impact</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
